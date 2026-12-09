@@ -1,3 +1,4 @@
+
 # Telegram Clinic Booking Bot (Arabic)
 
 A working sample Telegram bot that lets patients of a clinic or office book an
@@ -5,15 +6,15 @@ appointment in Arabic: pick a service, pick a day, pick a free time slot, type
 your name, get a booking number. The same shape fits a pharmacy, a salon, or
 any small office that takes appointments.
 
-Sample project. Built with AI assistance as a small demonstration of an
-automation workflow. Sample data is made up.
+Sample project. A small demonstration of an automation workflow. Sample
+data is made up.
 
 ## Features
 
 - Arabic interface, Telegram inline keyboards (no typing except the name).
 - 30-minute slots, 10:00-20:00, next 7 days (easy to change in `booking.py`).
 - Double booking is impossible: a taken slot disappears for everyone else.
-- `/mine` lists your bookings, `/cancel <id>` cancels one.
+- `/mine` lists your bookings, `/cancel ` cancels one.
 - Bookings stored in sqlite. Python standard library only, no pip installs.
 
 ## Run it
